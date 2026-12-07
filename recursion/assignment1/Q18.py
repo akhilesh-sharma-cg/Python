@@ -1,0 +1,2 @@
+# If a recursive function makes too many nested calls, it exceeds the recursion limit which cause in the 'RecusrionError'.
+# A loop is a better choice for a very large counting task as it dosen't have any limit and it will not cause any limit errors, unlike recursion which has a limit and cause error if the limit exceeds.

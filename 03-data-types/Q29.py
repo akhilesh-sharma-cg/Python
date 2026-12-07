@@ -9,3 +9,4 @@ print(type(product_quantity))
 print(type(product_price))
 print(type(product_available))
 print(type(product_discount))
+

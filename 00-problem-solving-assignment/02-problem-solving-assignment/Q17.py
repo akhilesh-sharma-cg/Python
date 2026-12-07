@@ -5,7 +5,7 @@ for i in range(5):
     name = input("Enter student name: ")
     marks = int(input("Enter marks: "))
 
-    # Grade
+    
     if marks >= 90:
         grade = "A"
     elif marks >= 75:
@@ -17,17 +17,16 @@ for i in range(5):
     else:
         grade = "F"
 
-    # Count vowels
     vowels = 0
 
     for j in name:
         if j in "aeiouAEIOU":
             vowels += 1
 
-    # Count characters
+
     characters = len(name)
 
-    # Count consonants
+  
     consonants = characters - vowels
 
     print("Grade:", grade)
@@ -42,7 +41,7 @@ for i in range(5):
     else:
         print("Vowels and consonants are equal")
 
-    # Highest marks
+  
     if marks > highest_marks:
         highest_marks = marks
         highest_name = name

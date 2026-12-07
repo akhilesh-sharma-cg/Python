@@ -324,3 +324,13 @@ n = 0
 
 # OUTPUT:- 
 # C
+
+# s = input()
+
+# for i in range(len(s)):
+#     if s.count(s[i]) >= 2:
+#         print(s[i])
+#         break
+# else:
+#     print("No repeated character")
+
