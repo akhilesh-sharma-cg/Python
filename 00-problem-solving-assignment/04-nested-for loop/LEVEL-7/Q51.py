@@ -1,10 +1,21 @@
-n=int(input("ENTER A NUMBER:"))
-for i in range(2,n+1):
-    count=0
-    for j in range(1,i+1):
-        if i%j==0:
-            count+=1
-    if count==2:
-        print(i,"->",end=" ") 
+# n=int(input("ENTER A NUMBER:"))
+# for i in range(2,n+1):
+#     count=0
+#     for j in range(1,i+1):
+#         if i%j==0:
+#             count+=1
+#     if count==2:
+#         print(i,"->",end=" ") 
+
+def prime(n):
+    for i in range(0,n+1):
+        count=0
+        for j in range(1,i+1):
+            if i%j==0:
+                count+=1
+        if count==2:
+            print(i,"->",end=" ")
+prime(n)                    
+
 
        
